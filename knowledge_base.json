@@ -1,0 +1,151 @@
+{
+  "club": {
+    "name": "SRM Insider Community",
+    "founded": "Early 2024",
+    "type": "Student-led initiative",
+    "social": {
+      "instagram": "http://www.instagram.com/srm_insider_community",
+      "linkedin": "https://www.linkedin.com/company/srm-insider-community"
+    },
+    "reach": "51.9K reach in just 14 days",
+    "interested_members": "100+ students shown interest",
+    "collaboration": "D2D (Dorm to Dorm) proposed joint workshops and events"
+  },
+  "about": "SRM Insider Community is a student-led initiative founded in early 2024 by passionate individuals to bridge the gap between students and impactful resources. Run by a core team of SRM students across multiple domains, the club operates as a centralized hub for building digital tools, driving student engagement, and fostering innovation on campus.",
+  "mission": [
+    "Create purpose-driven platforms that solve real student problems.",
+    "Build a tight-knit, inclusive community driven by curiosity and collaboration.",
+    "Support students in personal and professional development through real-world projects and peer learning.",
+    "Establish a culture of continuous innovation and open access.",
+    "Guide students in pursuing development, helping them learn new skills through hands-on projects.",
+    "Build college-friendly, safe, and accessible tools usable across all SRM campuses.",
+    "Develop solutions capable of addressing challenges not just in SRM, but in broader real-world contexts.",
+    "Provide guidance and opportunities in placement preparation, soft skills, and real-world corporate exposure through internships and project-based learning."
+  ],
+  "vision": "To become SRM's most impactful student-driven community—empowering students to build, connect, and innovate using the tools and opportunities we create. Our long-term goal is to develop products that solve real-world and college-specific problems. We aim to digitalize SRM in every possible way, creating tools and platforms that simplify student life across all campuses. Our vision includes expanding our presence to every SRM campus with a dedicated campus ambassador network and scaling our community to build as many effective tools as possible.",
+  "core_values": [
+    {"value": "Innovation", "description": "We encourage creativity and constantly experiment with new ideas."},
+    {"value": "Collaboration", "description": "We work together across domains, valuing every voice and contribution."},
+    {"value": "Inclusivity", "description": "We welcome all students regardless of background or domain."},
+    {"value": "Transparency", "description": "We share our work, progress, and processes openly."},
+    {"value": "Community Impact", "description": "Every project we create is designed to serve the student community."}
+  ],
+  "domains": [
+    {"name": "Tech Development", "description": "Building student-centric platforms and tools."},
+    {"name": "UI/UX & Design", "description": "Designing user-first interfaces for accessibility and engagement."},
+    {"name": "Marketing & Community", "description": "Managing communications, outreach, and user growth."},
+    {"name": "Social Media Management", "description": "Handling branding, engagement, and digital presence across platforms."},
+    {"name": "Content & Strategy", "description": "Creating engaging content and maintaining alignment with student needs."},
+    {"name": "Operations & Events", "description": "Organizing meetups, onboarding, and project execution."},
+    {"name": "Real-World Software Applications", "description": "Developing scalable and impactful software projects that address genuine user needs."},
+    {"name": "Hardware & IoT Projects", "description": "Exploring and building innovative hardware-based solutions and prototypes."},
+    {"name": "Career Development", "description": "Supporting students with placement prep, soft skills training, corporate internship guidance, and mentorship."},
+    {"name": "Open Innovation & Collaboration", "description": "Partnering with other communities, clubs, and developers to co-create solutions."},
+    {"name": "Freelance Support", "description": "Helping students gain experience in corporate life and good internship opportunities."}
+  ],
+  "projects": [
+    {
+      "name": "SRM Roomie",
+      "description": "A roommate-finding platform for freshers to connect based on preferences like location, stream, and hostel type.",
+      "link": "https://srmroomie.srminsider.live/signin",
+      "purpose": "Helps new students find compatible roommates before they arrive on campus.",
+      "features": ["Match by location preference", "Match by stream/branch", "Match by hostel type", "Connect with potential roommates"]
+    },
+    {
+      "name": "Vaultify",
+      "description": "A secure place to store academic documents like mark sheets, certificates, and ID cards — all in one click.",
+      "link": "https://vaultify.srminsider.live/",
+      "purpose": "Provides a centralized, secure digital storage for all important academic documents.",
+      "features": ["Store mark sheets", "Store certificates", "Store ID cards", "One-click access", "Secure storage"]
+    },
+    {
+      "name": "SRM Seat Finder",
+      "description": "Helps students predict their branch and seat allocation chances using smart filters and previous year data.",
+      "link": "https://seat.finder.srminsider.live/",
+      "purpose": "Helps prospective students understand their chances of getting into desired branches at SRM.",
+      "features": ["Branch prediction", "Seat allocation prediction", "Smart filters", "Previous year data analysis"]
+    },
+    {
+      "name": "Telegram Bot",
+      "description": "A fast, easy-to-use bot that helps students get access to forms, tools, and updates directly on Telegram.",
+      "link": "https://t.me/srm_academia_bot",
+      "purpose": "Provides quick access to SRM Insider tools and updates via Telegram.",
+      "features": ["Access forms quickly", "Get tools", "Receive updates", "Fast and easy to use"]
+    },
+    {
+      "name": "SRM Lost and Found",
+      "description": "Helps students find their lost items in the campus of SRM University. Available for all campuses.",
+      "link": "https://lf.srminsider.live/",
+      "purpose": "Provides a digital platform to report and find lost items across all SRM campuses.",
+      "features": ["Report lost items", "Search for lost items", "Available across all SRM campuses", "Campus-wide coverage"]
+    }
+  ],
+  "upcoming_projects": [
+    {
+      "name": "SRM Insider Official Website",
+      "description": "A techy, interactive portfolio showcasing all tools, team, events, and updates."
+    },
+    {
+      "name": "SRM E-Library",
+      "description": "A centralized platform for accessing notes, previous year papers, and academic resources contributed by students."
+    },
+    {
+      "name": "Team Finder",
+      "description": "A smart tool to help students find like-minded peers for hackathons, group projects, or startups."
+    },
+    {
+      "name": "Event Booking System",
+      "description": "A streamlined portal for students to view, register, and manage entries for college events, workshops, and fests."
+    },
+    {
+      "name": "Java-SRM Food Court Digitalization",
+      "description": "A web and app-based solution allowing students to order from any restaurant in Java food court. Users get notifications when their food is ready to avoid long queues and crowding."
+    }
+  ],
+  "team": {
+    "president": {
+      "name": "Anuj Tiwari",
+      "reg_no": "RA2211031010052",
+      "year": "4th",
+      "linkedin": "https://www.linkedin.com/in/anuj-rishu",
+      "role": "Founder & President"
+    },
+    "core_team": [
+      {"name": "Kshitiz Kamal", "reg_no": "RA2211053010057", "year": "4th", "linkedin": "https://www.linkedin.com/in/kshitizkamal"},
+      {"name": "Ayush Dwibedi", "reg_no": "RA2411003012468", "year": "2nd", "linkedin": "https://www.linkedin.com/in/ayush-dwibedi-9670252a8"},
+      {"name": "Arihant Jain", "reg_no": "RA2311028010118", "year": "3rd", "linkedin": "https://www.linkedin.com/in/arihantjain6739/"},
+      {"name": "Pulkit Gosain", "reg_no": "RA2311003011436", "year": "3rd", "linkedin": "https://www.linkedin.com/in/pulkit-gosain-684158287"},
+      {"name": "Aditya Khandelwal", "reg_no": "RA2311026010462", "year": "3rd", "linkedin": "https://www.linkedin.com/in/adityakhandelwal9"},
+      {"name": "Yash Phoghat", "reg_no": "RA2311003011290", "year": "3rd", "linkedin": "https://www.linkedin.com/in/yash-phoghat"},
+      {"name": "Krishna Keshab Banik", "reg_no": "RA2411026011003", "year": "2nd", "linkedin": "https://www.linkedin.com/in/krishna-keshab-banik-067819324/"}
+    ],
+    "domain_teams": [
+      {"name": "Product & Development", "description": "Building software tools and managing tech infrastructure."},
+      {"name": "UI/UX & Visual Design", "description": "Designing user interfaces, product layouts, and branding visuals."},
+      {"name": "Media & Marketing", "description": "Handling social media, campaigns, and community growth."},
+      {"name": "Content & Communication", "description": "Creating written content, microcopy, documentation, and messaging."},
+      {"name": "Events & Operations", "description": "Planning, executing, and managing events and internal operations."},
+      {"name": "Research & Outreach", "description": "Conducting feedback loops, outreach, collaborations, and innovation scouting."}
+    ]
+  },
+  "membership": {
+    "eligibility": "Open to all SRM students from any year or department.",
+    "selection_process": ["Application", "Task Round", "Short Interview", "Background Check"],
+    "benefits": [
+      "Real project exposure",
+      "Certificate & portfolio-worthy experience",
+      "Networking & mentorship opportunities",
+      "Priority access to Insider events and launches",
+      "Career guidance and placement support from peers and mentors"
+    ]
+  },
+  "collaborations": {
+    "open_to": [
+      "Inter-club collaborations for projects, outreach, and events",
+      "Mentorships with alumni or external experts",
+      "Sponsorships to support and scale our tools",
+      "Guest sessions or workshops from domain experts"
+    ],
+    "existing": "D2D (Dorm to Dorm) proposed collaboration for joint workshops and events."
+  }
+}

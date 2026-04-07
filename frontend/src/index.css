@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent-blue: #3b82f6;
+  --color-accent-purple: #8b5cf6;
+}
+
+@layer base {
+  body {
+    @apply bg-[#0b0d14] text-gray-50;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    /* Soft noise texture */
+    background-image: radial-gradient(circle at 50% -20%, #172033 0%, rgba(11, 13, 20, 1) 50%);
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  .animate-gradient-x {
+    animation: gradient-x 3s ease infinite;
+  }
+}
+
+@keyframes gradient-x {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-[#1e293b] rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-blue-500/50;
+}
